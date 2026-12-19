@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 392 246" width="392" height="246">
+  <title>IoT, Web &amp; Utilities</title>
+  <style>
+  text { font-family: "Segoe UI Variable Display", "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
+  .m { font-family: ui-monospace, "SF Mono", "Cascadia Mono", Consolas, monospace; }
+  .fl { fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-dasharray: 5 7; }
+  @media (prefers-reduced-motion: no-preference) {
+    .fl { animation: fl 1.4s linear infinite; }
+  }
+  @keyframes fl { to { stroke-dashoffset: -24; } }
+</style>
+  <rect x="4" y="4" width="384" height="238" rx="14" fill="#11161f" stroke="#212b3a" stroke-width="1.5"/>
+  <text x="26" y="38" class="m" fill="#34d399" font-size="11" font-weight="600" letter-spacing="1">FOCUS 03</text>
+  <text x="26" y="70" fill="#f1f5f9" font-size="20" font-weight="700">IoT, Web &amp; Utilities</text>
+  <text x="26" y="106" fill="#94a3b8" font-size="13.5">Real-time sensor dashboards,</text>
+  <text x="26" y="128" fill="#94a3b8" font-size="13.5">YouTube automation scripts, and</text>
+  <text x="26" y="150" fill="#94a3b8" font-size="13.5">lightweight Windows C++ mods.</text>
+  <g transform="translate(26, 174)"><rect x="0" y="8" width="82" height="26" rx="6" fill="#0f172a" stroke="#293548"/><text x="11" y="25" class="m" fill="#cbd5e1" font-size="11">TypeScript</text><rect x="90" y="8" width="56" height="26" rx="6" fill="#0f172a" stroke="#293548"/><text x="102" y="25" class="m" fill="#cbd5e1" font-size="11">React</text><rect x="154" y="8" width="48" height="26" rx="6" fill="#0f172a" stroke="#293548"/><text x="166" y="25" class="m" fill="#cbd5e1" font-size="11">C++</text></g>
+</svg>

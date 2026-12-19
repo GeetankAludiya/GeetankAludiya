@@ -1,83 +1,18 @@
-<div align="center">
-  <img src="./assets/banner.svg" alt="Geetank Aludiya — Data Scientist & AI Engineer" width="100%" />
-</div>
+<p><img src="assets/banner.svg" width="100%" alt="Turning raw data and documents into structured, verifiable insights."></p>
 
-<br/>
+<p>I’m a data science and AI learner &amp; builder. My work spans exploratory data analysis, regression modeling, local-first hybrid RAG pipelines, IoT monitoring dashboards, and lightweight automation tools.</p>
 
-<div align="center">
-  <a href="mailto:gauravjangid152700@gmail.com">
-    <img src="https://img.shields.io/badge/Contact-gauravjangid152700%40gmail.com-0ea5e9?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/GeetankAludiya?tab=repositories">
-    <img src="https://img.shields.io/badge/Public_Repos-9-1e293b?style=flat-square&logo=github&logoColor=white" alt="Repositories" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=GeetankAludiya&label=Profile%20Views&color=38bdf8&style=flat-square" alt="Profile Views" />
-</div>
+<h3>Focus areas</h3>
+<p>
+<img src="assets/focus-rag.svg" width="33.33%" alt="Local AI &amp; Hybrid RAG: Dense vector search paired with BM25 retrieval, LangGraph flows, and cited, reproducible answers."><img src="assets/focus-ds.svg" width="33.33%" alt="Data Science &amp; ML: Cleaning raw datasets, engineering features, regression modeling, and visualizing patterns clearly."><img src="assets/focus-systems.svg" width="33.33%" alt="IoT, Web &amp; Utilities: Real-time sensor dashboards, YouTube automation scripts, and lightweight Windows C++ mods.">
+</p>
 
----
+<h3>Projects</h3>
+<p>
+<a href="https://github.com/GeetankAludiya/KnowledgeAI"><img src="assets/repo-knowledgeai.svg" width="100%" alt="KnowledgeAI: Local-first agentic hybrid RAG combining dense search, BM25, cited answers, and reproducible evaluation."></a>
+<a href="https://github.com/GeetankAludiya/PyShorts"><img src="assets/repo-pyshorts.svg" width="50%" alt="PyShorts: AI-powered YouTube-to-Shorts generator built in Python."></a><a href="https://github.com/GeetankAludiya/Smart-Farming-Monitoring-System-Dashboard"><img src="assets/repo-smartfarm.svg" width="50%" alt="Smart-Farming-Monitoring-System-Dashboard: Real-time crop health and environmental sensor monitoring using ESP32, MongoDB, Node.js, and React."></a>
+<a href="https://github.com/GeetankAludiya/Youtube-Trend-Analyzer-InternPro-Project-Data-Science-team-02"><img src="assets/repo-youtube.svg" width="50%" alt="Youtube-Trend-Analyzer: Regional trending video ingestion via YouTube Data API v3, engagement feature engineering, and Matplotlib insights."></a><a href="https://github.com/GeetankAludiya/Greenhouse-Gas-Emission-Prediction-Project-by-Edunet"><img src="assets/repo-ml.svg" width="50%" alt="Greenhouse Gas &amp; House Price Prediction: End-to-end preprocessing, EDA, feature engineering, and regression models in Jupyter Notebooks."></a>
+<a href="https://github.com/GeetankAludiya/Ecommerce-Sales-Analysis-Excel"><img src="assets/repo-bi.svg" width="50%" alt="E-Commerce Sales &amp; HR Attrition Dashboards: Interactive Pivot Table &amp; KPI dashboards in Excel."></a><a href="https://github.com/GeetankAludiya/taskbar-tray-adaptive-contrast"><img src="assets/repo-windhawk.svg" width="50%" alt="taskbar-tray-adaptive-contrast: Lightweight Windhawk mod for Windows 11."></a>
+</p>
 
-### About Me
-
-I design and ship **end-to-end AI, Data Science, and Full-Stack systems** — bridging machine learning, agentic RAG pipelines, and interactive analytics dashboards.
-
-- **Agentic AI & RAG:** Building local-first hybrid retrieval systems (`LangChain`, `LangGraph`, `Ollama`, `FastAPI`) with cited answers and reproducible evaluation.
-- **Data Science & ML:** End-to-end EDA, feature engineering, predictive regression modeling, and KPI dashboards (`Python`, `Pandas`, `Scikit-Learn`, `Matplotlib`, `Excel`).
-- **Full-Stack & Systems:** Real-time IoT monitoring (`TypeScript`, `React`, `Node.js`, `MongoDB`, `ESP32`) and lightweight Windows utilities (`C++`).
-
----
-
-### Tech Stack
-
-<div align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,ts,react,fastapi,nodejs,mongodb,cpp,git,vscode,github&theme=dark" alt="Tech Stack" />
-  </a>
-</div>
-
-<br/>
-
-<div align="center">
-  <code>LangChain</code> &nbsp;•&nbsp;
-  <code>LangGraph</code> &nbsp;•&nbsp;
-  <code>Ollama</code> &nbsp;•&nbsp;
-  <code>Pandas</code> &nbsp;•&nbsp;
-  <code>NumPy</code> &nbsp;•&nbsp;
-  <code>Scikit-Learn</code> &nbsp;•&nbsp;
-  <code>Matplotlib</code> &nbsp;•&nbsp;
-  <code>Jupyter</code> &nbsp;•&nbsp;
-  <code>Excel BI</code>
-</div>
-
----
-
-### Featured Work
-
-| Project | Focus | Stack | Overview |
-| :--- | :--- | :--- | :--- |
-| [**KnowledgeAI**](https://github.com/GeetankAludiya/KnowledgeAI) | Agentic RAG | `Python` `LangGraph` `Ollama` `FastAPI` `React` | Local-first hybrid RAG combining dense search, BM25, cited answers & reproducible evaluation |
-| [**PyShorts**](https://github.com/GeetankAludiya/PyShorts) | AI Automation | `Python` | AI-powered YouTube-to-Shorts video generation pipeline |
-| [**Smart Farming Dashboard**](https://github.com/GeetankAludiya/Smart-Farming-Monitoring-System-Dashboard) | IoT & Full-Stack | `TypeScript` `React` `Node.js` `MongoDB` `ESP32` | Real-time crop health and environmental sensor monitoring platform |
-| [**YouTube Trend Analyzer**](https://github.com/GeetankAludiya/Youtube-Trend-Analyzer-InternPro-Project-Data-Science-team-02) | Data Science | `Python` `YouTube API` `Pandas` `Matplotlib` | Regional trending video ingestion, engagement feature engineering & visual EDA |
-| [**Greenhouse Gas Prediction**](https://github.com/GeetankAludiya/Greenhouse-Gas-Emission-Prediction-Project-by-Edunet) | Machine Learning | `Python` `Jupyter` `Regression` | Data preprocessing, feature engineering & regression modeling for emissions |
-| [**Boston House Price Prediction**](https://github.com/GeetankAludiya/Boston-House-Price-Prediction-By-Geetank-Aludiya) | Machine Learning | `Python` `Jupyter` `Regression` | Exploratory analysis & predictive housing price regression |
-| [**E-Commerce & HR BI Dashboards**](https://github.com/GeetankAludiya/Ecommerce-Sales-Analysis-Excel) | Analytics | `Excel` `Pivot Tables` `KPIs` | Interactive sales/profit and [HR attrition](https://github.com/GeetankAludiya/Hr-Employee-Attrition-Analysis) KPI dashboards |
-| [**Taskbar Tray Adaptive Contrast**](https://github.com/GeetankAludiya/taskbar-tray-adaptive-contrast) | Windows Systems | `C++` `Windhawk` | Lightweight Windows 11 mod adapting tray & clock contrast to taskbar backdrop |
-
----
-
-### GitHub Analytics
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=GeetankAludiya&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=cbd5e1" height="170" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GeetankAludiya&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=cbd5e1" height="170" alt="Top Languages" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=GeetankAludiya&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8" alt="GitHub Streak" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="./assets/footer.svg" alt="Footer" width="100%" />
-</div>
+<sub>Public repositories on GitHub.</sub>

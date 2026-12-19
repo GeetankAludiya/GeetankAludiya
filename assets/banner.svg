@@ -1,62 +1,58 @@
-<svg width="1200" height="260" viewBox="0 0 1200 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340">
+  <title>Exploring how data, machine learning, and local AI systems turn raw signals into clear decisions.</title>
+  <style>
+  text { font-family: "Segoe UI Variable Display", "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
+  .m { font-family: ui-monospace, "SF Mono", "Cascadia Mono", Consolas, monospace; }
+  .fl { fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-dasharray: 5 7; }
+  @media (prefers-reduced-motion: no-preference) {
+    .fl { animation: fl 1.4s linear infinite; }
+  }
+  @keyframes fl { to { stroke-dashoffset: -24; } }
+</style>
   <defs>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0d1117"/>
-      <stop offset="55%" stop-color="#111827"/>
-      <stop offset="100%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#131b26"/>
     </linearGradient>
-    <radialGradient id="glowLeft" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(220 130) rotate(15) scale(420 200)">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18"/>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(930 170) scale(300 180)">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.14"/>
       <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glowRight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(980 130) rotate(-15) scale(340 190)">
-      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.20"/>
-      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="accentLine" x1="64" y1="0" x2="420" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38bdf8"/>
-      <stop offset="100%" stop-color="#818cf8"/>
-    </linearGradient>
-    <pattern id="dotGrid" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#334155" fill-opacity="0.45"/>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="0.8" stroke-opacity="0.55"/>
     </pattern>
   </defs>
 
-  <!-- Base Card -->
-  <rect x="2" y="2" width="1196" height="256" rx="18" fill="url(#bgGrad)" stroke="#1e293b" stroke-width="2"/>
-  <rect x="2" y="2" width="1196" height="256" rx="18" fill="url(#dotGrid)"/>
-  <rect x="2" y="2" width="1196" height="256" rx="18" fill="url(#glowLeft)"/>
-  <rect x="2" y="2" width="1196" height="256" rx="18" fill="url(#glowRight)"/>
+  <rect x="1" y="1" width="1198" height="338" rx="16" fill="url(#bg)" stroke="#212b3a" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="338" rx="16" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="338" rx="16" fill="url(#glow)"/>
 
-  <!-- Terminal Pill -->
-  <rect x="64" y="48" width="335" height="30" rx="15" fill="#1e293b" stroke="#334155" stroke-width="1"/>
-  <circle cx="84" cy="63" r="5" fill="#38bdf8"/>
-  <text x="98" y="68" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600">~/geetank-aludiya  •  ai &amp; data science</text>
+  <text x="56" y="74" class="m" fill="#38bdf8" font-size="13" font-weight="600" letter-spacing="1.2">DATA SCIENCE  •  MACHINE LEARNING  •  LOCAL AI</text>
 
-  <!-- Main Name -->
-  <text x="64" y="138" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="-1">Geetank Aludiya</text>
+  <text x="56" y="132" fill="#f1f5f9" font-size="33" font-weight="700">Turning raw data and documents</text>
+  <text x="56" y="174" fill="#f1f5f9" font-size="33" font-weight="700">into structured, verifiable insights.</text>
 
-  <!-- Accent Bar -->
-  <rect x="64" y="156" width="160" height="4" rx="2" fill="url(#accentLine)"/>
+  <text x="56" y="228" fill="#94a3b8" font-size="16" font-weight="400">Building experiments across exploratory analytics, regression modeling,</text>
+  <text x="56" y="253" fill="#94a3b8" font-size="16" font-weight="400">agentic hybrid RAG, IoT telemetry, and lightweight automation.</text>
 
-  <!-- Subtitle -->
-  <text x="64" y="196" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="500">Data Scientist   •   Agentic AI &amp; RAG Engineer   •   Full-Stack Builder</text>
+  <rect x="56" y="284" width="88" height="3" rx="1.5" fill="#38bdf8"/>
+  <rect x="152" y="284" width="32" height="3" rx="1.5" fill="#818cf8" opacity="0.7"/>
 
-  <!-- Minimalist Neural / Data Node Graphic (Right) -->
-  <g opacity="0.9">
-    <line x1="910" y1="75" x2="1010" y2="110" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="2"/>
-    <line x1="910" y1="130" x2="1010" y2="110" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="2"/>
-    <line x1="910" y1="185" x2="1010" y2="155" stroke="#818cf8" stroke-opacity="0.45" stroke-width="2"/>
-    <line x1="910" y1="130" x2="1010" y2="155" stroke="#818cf8" stroke-opacity="0.35" stroke-width="2"/>
-    <line x1="1010" y1="110" x2="1105" y2="132" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="2.5"/>
-    <line x1="1010" y1="155" x2="1105" y2="132" stroke="#818cf8" stroke-opacity="0.6" stroke-width="2.5"/>
+  <g transform="translate(720, 58)">
+    <rect x="0" y="24" width="150" height="64" rx="10" fill="#0f172a" stroke="#293548" stroke-width="1.5"/>
+    <text x="18" y="50" class="m" fill="#38bdf8" font-size="11" font-weight="600">01 / INPUTS</text>
+    <text x="18" y="71" fill="#e2e8f0" font-size="14" font-weight="600">Datasets &amp; Docs</text>
 
-    <circle cx="910" cy="75" r="8" fill="#0f172a" stroke="#38bdf8" stroke-width="2.5"/>
-    <circle cx="910" cy="130" r="8" fill="#0f172a" stroke="#38bdf8" stroke-width="2.5"/>
-    <circle cx="910" cy="185" r="8" fill="#0f172a" stroke="#818cf8" stroke-width="2.5"/>
-    <circle cx="1010" cy="110" r="10" fill="#0f172a" stroke="#38bdf8" stroke-width="2.5"/>
-    <circle cx="1010" cy="155" r="10" fill="#0f172a" stroke="#818cf8" stroke-width="2.5"/>
-    <circle cx="1105" cy="132" r="14" fill="#1e293b" stroke="#38bdf8" stroke-width="3"/>
-    <circle cx="1105" cy="132" r="5" fill="#38bdf8"/>
+    <rect x="0" y="136" width="150" height="64" rx="10" fill="#0f172a" stroke="#293548" stroke-width="1.5"/>
+    <text x="18" y="162" class="m" fill="#818cf8" font-size="11" font-weight="600">02 / TELEMETRY</text>
+    <text x="18" y="183" fill="#e2e8f0" font-size="14" font-weight="600">APIs &amp; Sensors</text>
+
+    <path d="M 150 56 C 195 56, 195 112, 232 112" class="fl" stroke="#38bdf8"/>
+    <path d="M 150 168 C 195 168, 195 112, 232 112" class="fl" stroke="#818cf8"/>
+
+    <rect x="232" y="74" width="184" height="76" rx="12" fill="#131f33" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.5"/>
+    <text x="250" y="102" class="m" fill="#38bdf8" font-size="11" font-weight="600">03 / PIPELINE</text>
+    <text x="250" y="124" fill="#f8fafc" font-size="15" font-weight="700">ML &amp; Hybrid RAG</text>
+    <text x="250" y="140" fill="#94a3b8" font-size="11">EDA • BM25 • Dense</text>
   </g>
 </svg>
