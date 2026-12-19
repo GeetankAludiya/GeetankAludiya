@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 596 184" width="596" height="184">
+  <title>Analytics, EDA &amp; Modeling</title>
+  <style>
+  text { font-family: "Segoe UI Variable Display", "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
+  .m { font-family: ui-monospace, "SF Mono", "Cascadia Mono", Consolas, monospace; }
+  .fl { fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-dasharray: 5 7; }
+  @media (prefers-reduced-motion: no-preference) {
+    .fl { animation: fl 1.4s linear infinite; }
+  }
+  @keyframes fl { to { stroke-dashoffset: -24; } }
+</style>
+  <rect x="4" y="4" width="588" height="176" rx="14" fill="#11161f" stroke="#212b3a" stroke-width="1.5"/>
+  <circle cx="28" cy="34" r="4.5" fill="#818cf8"/>
+  <text x="42" y="38" class="m" fill="#818cf8" font-size="11.5" font-weight="600" letter-spacing="0.8">01  •  DATA &amp; MACHINE LEARNING</text>
+  <text x="24" y="70" fill="#f8fafc" font-size="19.5" font-weight="700">Analytics, EDA &amp; Modeling</text>
+  <text x="24" y="100" fill="#94a3b8" font-size="13.5">Cleaning messy datasets, engineering predictive features,</text>
+  <text x="24" y="120" fill="#94a3b8" font-size="13.5">and building regression models &amp; visual reports.</text>
+  <rect x="24" y="138" width="65" height="26" rx="6" fill="#0f172a" stroke="#293548"/><text x="35" y="155" class="m" fill="#cbd5e1" font-size="11">Python</text><rect x="97.2" y="138" width="65" height="26" rx="6" fill="#0f172a" stroke="#293548"/><text x="108.2" y="155" class="m" fill="#cbd5e1" font-size="11">Pandas</text><rect x="170.4" y="138" width="58" height="26" rx="6" fill="#0f172a" stroke="#293548"/><text x="181.4" y="155" class="m" fill="#cbd5e1" font-size="11">NumPy</text><rect x="236.4" y="138" width="108" height="26" rx="6" fill="#0f172a" stroke="#293548"/><text x="247.4" y="155" class="m" fill="#cbd5e1" font-size="11">Scikit-Learn</text><rect x="352.8" y="138" width="94" height="26" rx="6" fill="#0f172a" stroke="#293548"/><text x="363.8" y="155" class="m" fill="#cbd5e1" font-size="11">Matplotlib</text><rect x="454.8" y="138" width="58" height="26" rx="6" fill="#0f172a" stroke="#293548"/><text x="465.8" y="155" class="m" fill="#cbd5e1" font-size="11">Excel</text>
+</svg>
